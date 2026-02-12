@@ -89,4 +89,6 @@ make
 
 4. 编译运行（VSCode）
 
-使用 VSCode 打开项目文件夹，点击 CMake 插件。然后点击 Debug 进行调试，或点击 Lauch 直接运行。 
+因为 VSCode 自带的 Debug 插件需要另外设置，所以我们没有采用这种方式。
+
+使用 VSCode 打开项目文件夹，点击 CMake 插件。然后在PROJECT STATUS 栏中点击 Debug 进行调试，点击 Lauch 直接运行。 
